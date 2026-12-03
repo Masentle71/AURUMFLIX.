@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Poster artwork for Laughing Matters">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a1d00"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".88"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bg)"/>
+<line x1="260.0" y1="228.0" x2="600.0" y2="228.0" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="259.0884651807325" y1="238.41889066001582" x2="593.9231012048832" y2="297.45927106677215" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="256.3815572471545" y1="248.52120859954013" x2="575.8770483143634" y2="364.8080573302675" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="251.96152422706632" y1="258.0" x2="546.4101615137755" y2="428.0" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="245.96266658713867" y1="266.56725658119234" x2="506.41777724759123" y2="485.1150438746157" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="238.56725658119237" y1="273.9626665871387" x2="457.11504387461576" y2="534.4177772475912" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="230.0" y1="279.9615242270663" x2="400.00000000000006" y2="574.4101615137754" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="220.52120859954013" y1="284.3815572471545" x2="336.8080573302675" y2="603.8770483143633" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="210.41889066001582" y1="287.0884651807325" x2="269.45927106677215" y2="621.9231012048832" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="200.0" y1="288.0" x2="200.00000000000003" y2="628.0" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="189.58110933998418" y1="287.0884651807325" x2="130.54072893322788" y2="621.9231012048832" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="179.4787914004599" y1="284.3815572471545" x2="63.19194266973261" y2="603.8770483143634" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="170.0" y1="279.9615242270663" x2="8.526512829121202e-14" y2="574.4101615137755" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="161.43274341880763" y1="273.9626665871387" x2="-57.115043874615765" y2="534.4177772475912" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="154.03733341286133" y1="266.5672565811924" x2="-106.41777724759118" y2="485.11504387461576" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="148.03847577293368" y1="258.0" x2="-146.4101615137754" y2="428.0000000000001" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="143.6184427528455" y1="248.52120859954013" x2="-175.87704831436332" y2="364.80805733026756" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="140.9115348192675" y1="238.41889066001582" x2="-193.9231012048832" y2="297.4592710667721" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="140.0" y1="228.0" x2="-200.0" y2="228.00000000000006" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="140.9115348192675" y1="217.5811093399842" x2="-193.92310120488327" y2="158.540728933228" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="143.6184427528455" y1="207.47879140045987" x2="-175.87704831436338" y2="91.19194266973253" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="148.03847577293368" y1="198.0" x2="-146.41016151377545" y2="27.999999999999943" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="154.0373334128613" y1="189.43274341880766" x2="-106.41777724759135" y2="-29.115043874615594" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="161.43274341880763" y1="182.03733341286133" x2="-57.115043874615765" y2="-78.41777724759118" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="169.99999999999997" y1="176.03847577293368" x2="-1.7053025658242404e-13" y2="-118.41016151377534" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="179.4787914004599" y1="171.6184427528455" x2="63.19194266973258" y2="-147.87704831436338" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="189.58110933998418" y1="168.9115348192675" x2="130.54072893322785" y2="-165.9231012048832" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="200.0" y1="168.0" x2="199.99999999999991" y2="-172.0" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="210.4188906600158" y1="168.9115348192675" x2="269.459271066772" y2="-165.92310120488327" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="220.52120859954013" y1="171.6184427528455" x2="336.8080573302676" y2="-147.87704831436332" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="229.99999999999997" y1="176.03847577293365" x2="399.9999999999998" y2="-118.41016151377562" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="238.56725658119234" y1="182.0373334128613" x2="457.1150438746157" y2="-78.41777724759123" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="245.96266658713867" y1="189.43274341880763" x2="506.4177772475911" y2="-29.11504387461582" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="251.96152422706632" y1="198.00000000000003" x2="546.4101615137755" y2="28.000000000000142" stroke="#fff" stroke-width="6" opacity=".18"/>
+<line x1="256.3815572471545" y1="207.4787914004599" x2="575.8770483143634" y2="91.19194266973255" stroke="#fff" stroke-width="2" opacity=".18"/>
+<line x1="259.0884651807325" y1="217.58110933998418" x2="593.9231012048832" y2="158.54072893322785" stroke="#fff" stroke-width="6" opacity=".18"/>
+<circle cx="200.0" cy="228.0" r="68.0" fill="#fff" opacity=".9"/>
+<circle cx="200.0" cy="228.0" r="48.0" fill="#fbbf24"/>
+<rect width="400" height="600" fill="url(#fade)"/>
+<rect x="10" y="10" width="380" height="580" fill="none" stroke="#f5b84a" stroke-width="1.5" opacity=".55"/>
+<text x="24" y="42" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="3" fill="#f5b84a">AURUMFLIX SERIES</text>
+<text x="200" y="447" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#fff"><tspan x="200" dy="0">Laughing</tspan><tspan x="200" dy="46">Matters</tspan></text>
+<text x="200" y="560" text-anchor="middle" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="14" letter-spacing="4" fill="#f5b84a">COMEDY · 2025</text>
+</svg>

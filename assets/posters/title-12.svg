@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Poster artwork for The Last Harvest">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#451a03"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".88"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bg)"/>
+<circle cx="200.0" cy="228.0" r="88.0" fill="#fff" opacity=".85"/>
+<polygon points="0,360.0 80.0,310.0 180.0,355.0 280.0,295.0 400,350.0 400,600 0,600" fill="#000" opacity="0.35"/>
+<polygon points="0,402.0 80.0,352.0 180.0,397.0 280.0,337.0 400,392.0 400,600 0,600" fill="#000" opacity="0.5"/>
+<polygon points="0,450.0 80.0,400.0 180.0,445.0 280.0,385.0 400,440.0 400,600 0,600" fill="#000" opacity="0.7"/>
+<rect width="400" height="600" fill="url(#fade)"/>
+<rect x="10" y="10" width="380" height="580" fill="none" stroke="#f5b84a" stroke-width="1.5" opacity=".55"/>
+<text x="24" y="42" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="3" fill="#f5b84a">AURUMFLIX FILM</text>
+<text x="200" y="447" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#fff"><tspan x="200" dy="0">The Last</tspan><tspan x="200" dy="46">Harvest</tspan></text>
+<text x="200" y="560" text-anchor="middle" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="14" letter-spacing="4" fill="#f5b84a">DRAMA · 2021</text>
+</svg>

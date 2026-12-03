@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Poster artwork for Tears of Steel">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1d2a"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".88"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bg)"/>
+<rect x="0" y="407" width="29" height="193" fill="#000" opacity=".6"/>
+<rect x="6" y="441" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="18" y="441" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="18" y="529" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="18" y="551" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="6" y="573" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="32" y="476" width="45" height="124" fill="#000" opacity=".6"/>
+<rect x="38" y="488" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="38" y="510" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="50" y="510" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="50" y="532" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="62" y="532" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="62" y="554" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="38" y="576" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="50" y="576" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="80" y="307" width="30" height="293" fill="#000" opacity=".6"/>
+<rect x="98" y="319" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="86" y="341" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="86" y="363" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="98" y="363" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="86" y="385" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="98" y="385" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="86" y="407" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="86" y="429" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="86" y="451" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="98" y="451" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="98" y="495" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="98" y="517" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="98" y="539" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="86" y="561" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="86" y="583" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="113" y="368" width="31" height="232" fill="#000" opacity=".6"/>
+<rect x="131" y="380" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="119" y="402" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="131" y="402" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="119" y="424" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="131" y="424" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="119" y="468" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="131" y="490" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="119" y="512" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="131" y="512" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="131" y="534" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="131" y="556" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="119" y="578" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="147" y="353" width="32" height="247" fill="#000" opacity=".6"/>
+<rect x="153" y="365" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="153" y="387" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="153" y="409" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="165" y="431" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="153" y="453" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="165" y="475" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="165" y="497" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="165" y="519" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="165" y="563" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="182" y="336" width="34" height="264" fill="#000" opacity=".6"/>
+<rect x="188" y="370" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="200" y="392" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="200" y="414" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="188" y="436" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="188" y="458" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="200" y="458" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="188" y="480" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="200" y="524" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="200" y="568" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="219" y="383" width="46" height="217" fill="#000" opacity=".6"/>
+<rect x="237" y="395" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="237" y="417" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="249" y="417" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="225" y="439" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="237" y="439" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="249" y="439" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="237" y="461" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="225" y="505" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="225" y="549" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="249" y="549" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="225" y="571" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="249" y="571" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="268" y="337" width="26" height="263" fill="#000" opacity=".6"/>
+<rect x="274" y="371" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="274" y="459" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="274" y="503" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="297" y="488" width="26" height="112" fill="#000" opacity=".6"/>
+<rect x="326" y="460" width="34" height="140" fill="#000" opacity=".6"/>
+<rect x="344" y="494" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="344" y="516" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="332" y="538" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="344" y="538" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="363" y="406" width="32" height="194" fill="#000" opacity=".6"/>
+<rect x="381" y="418" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="369" y="440" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="369" y="506" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="381" y="506" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="381" y="528" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="369" y="550" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="398" y="407" width="41" height="193" fill="#000" opacity=".6"/>
+<rect x="404" y="419" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="428" y="419" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="428" y="463" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="428" y="485" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="404" y="507" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="428" y="507" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="416" y="529" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="404" y="551" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="416" y="551" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="404" y="573" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<rect x="428" y="573" width="5" height="8" fill="#fde68a" opacity=".85"/>
+<circle cx="300.0" cy="132.0" r="36.0" fill="#fff" opacity=".9"/>
+<rect width="400" height="600" fill="url(#fade)"/>
+<rect x="10" y="10" width="380" height="580" fill="none" stroke="#f5b84a" stroke-width="1.5" opacity=".55"/>
+<text x="24" y="42" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="3" fill="#f5b84a">AURUMFLIX FILM</text>
+<text x="200" y="470" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#fff"><tspan x="200" dy="0">Tears of Steel</tspan></text>
+<text x="200" y="560" text-anchor="middle" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="14" letter-spacing="4" fill="#f5b84a">SCI-FI · 2012</text>
+</svg>

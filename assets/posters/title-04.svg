@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Poster artwork for Orbit Seven">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050816"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".88"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bg)"/>
+<circle cx="312" cy="407" r="1.2" fill="#fff" opacity="0.82"/>
+<circle cx="210" cy="175" r="1.0" fill="#fff" opacity="0.42"/>
+<circle cx="319" cy="473" r="0.5" fill="#fff" opacity="0.93"/>
+<circle cx="134" cy="393" r="0.4" fill="#fff" opacity="0.86"/>
+<circle cx="141" cy="170" r="1.5" fill="#fff" opacity="0.97"/>
+<circle cx="246" cy="287" r="0.4" fill="#fff" opacity="0.50"/>
+<circle cx="209" cy="367" r="1.2" fill="#fff" opacity="0.36"/>
+<circle cx="312" cy="381" r="1.6" fill="#fff" opacity="0.80"/>
+<circle cx="297" cy="7" r="1.5" fill="#fff" opacity="0.86"/>
+<circle cx="331" cy="258" r="1.6" fill="#fff" opacity="0.49"/>
+<circle cx="134" cy="136" r="1.4" fill="#fff" opacity="0.74"/>
+<circle cx="235" cy="400" r="1.3" fill="#fff" opacity="0.74"/>
+<circle cx="143" cy="91" r="1.3" fill="#fff" opacity="0.45"/>
+<circle cx="196" cy="32" r="1.1" fill="#fff" opacity="0.36"/>
+<circle cx="329" cy="429" r="1.2" fill="#fff" opacity="0.39"/>
+<circle cx="285" cy="290" r="1.0" fill="#fff" opacity="0.92"/>
+<circle cx="260" cy="22" r="2.1" fill="#fff" opacity="0.45"/>
+<circle cx="17" cy="72" r="2.1" fill="#fff" opacity="0.31"/>
+<circle cx="214" cy="324" r="2.1" fill="#fff" opacity="0.96"/>
+<circle cx="276" cy="78" r="1.0" fill="#fff" opacity="0.93"/>
+<circle cx="180" cy="235" r="2.0" fill="#fff" opacity="0.60"/>
+<circle cx="85" cy="265" r="1.1" fill="#fff" opacity="0.57"/>
+<circle cx="192" cy="468" r="0.3" fill="#fff" opacity="0.93"/>
+<circle cx="202" cy="415" r="0.9" fill="#fff" opacity="0.78"/>
+<circle cx="8" cy="329" r="1.1" fill="#fff" opacity="0.53"/>
+<circle cx="160" cy="124" r="0.5" fill="#fff" opacity="0.94"/>
+<circle cx="248" cy="116" r="0.5" fill="#fff" opacity="0.74"/>
+<circle cx="225" cy="376" r="0.4" fill="#fff" opacity="0.86"/>
+<circle cx="2" cy="350" r="1.8" fill="#fff" opacity="0.96"/>
+<circle cx="208" cy="169" r="0.6" fill="#fff" opacity="0.85"/>
+<circle cx="378" cy="426" r="1.7" fill="#fff" opacity="1.00"/>
+<circle cx="200" cy="298" r="1.9" fill="#fff" opacity="0.99"/>
+<circle cx="151" cy="75" r="0.5" fill="#fff" opacity="0.45"/>
+<circle cx="288" cy="301" r="0.4" fill="#fff" opacity="0.53"/>
+<circle cx="6" cy="141" r="1.0" fill="#fff" opacity="0.67"/>
+<circle cx="106" cy="325" r="1.1" fill="#fff" opacity="0.30"/>
+<circle cx="234" cy="380" r="1.8" fill="#fff" opacity="0.74"/>
+<circle cx="319" cy="81" r="0.6" fill="#fff" opacity="0.96"/>
+<circle cx="204" cy="222" r="1.2" fill="#fff" opacity="0.34"/>
+<circle cx="123" cy="410" r="1.4" fill="#fff" opacity="0.72"/>
+<circle cx="278" cy="5" r="0.6" fill="#fff" opacity="0.44"/>
+<circle cx="143" cy="258" r="1.7" fill="#fff" opacity="0.97"/>
+<circle cx="117" cy="379" r="1.7" fill="#fff" opacity="0.59"/>
+<circle cx="351" cy="189" r="1.6" fill="#fff" opacity="0.52"/>
+<circle cx="129" cy="192" r="1.6" fill="#fff" opacity="0.84"/>
+<circle cx="96" cy="258" r="1.6" fill="#fff" opacity="0.53"/>
+<circle cx="226" cy="418" r="0.5" fill="#fff" opacity="0.68"/>
+<circle cx="124" cy="194" r="1.6" fill="#fff" opacity="0.50"/>
+<circle cx="20" cy="306" r="0.8" fill="#fff" opacity="0.68"/>
+<circle cx="146" cy="322" r="1.9" fill="#fff" opacity="1.00"/>
+<circle cx="107" cy="123" r="2.0" fill="#fff" opacity="0.93"/>
+<circle cx="342" cy="84" r="1.4" fill="#fff" opacity="0.87"/>
+<circle cx="269" cy="176" r="1.0" fill="#fff" opacity="0.80"/>
+<circle cx="365" cy="97" r="0.6" fill="#fff" opacity="0.63"/>
+<circle cx="120" cy="362" r="1.5" fill="#fff" opacity="0.37"/>
+<circle cx="225" cy="251" r="1.4" fill="#fff" opacity="0.68"/>
+<circle cx="165" cy="86" r="1.2" fill="#fff" opacity="0.48"/>
+<circle cx="13" cy="387" r="1.6" fill="#fff" opacity="0.42"/>
+<circle cx="155" cy="343" r="1.1" fill="#fff" opacity="0.49"/>
+<circle cx="297" cy="226" r="1.9" fill="#fff" opacity="0.65"/>
+<circle cx="165" cy="232" r="1.0" fill="#fff" opacity="0.86"/>
+<circle cx="205" cy="37" r="1.9" fill="#fff" opacity="0.90"/>
+<circle cx="66" cy="402" r="0.7" fill="#fff" opacity="0.39"/>
+<circle cx="175" cy="50" r="1.6" fill="#fff" opacity="0.48"/>
+<circle cx="286" cy="478" r="1.7" fill="#fff" opacity="0.87"/>
+<circle cx="70" cy="336" r="1.6" fill="#fff" opacity="0.42"/>
+<circle cx="292" cy="168" r="2.0" fill="#fff" opacity="0.50"/>
+<circle cx="194" cy="254" r="1.2" fill="#fff" opacity="0.91"/>
+<circle cx="256" cy="328" r="1.7" fill="#fff" opacity="0.86"/>
+<circle cx="83" cy="87" r="0.7" fill="#fff" opacity="0.58"/>
+<circle cx="43" cy="296" r="1.4" fill="#fff" opacity="0.80"/>
+<circle cx="362" cy="362" r="0.6" fill="#fff" opacity="0.42"/>
+<circle cx="363" cy="355" r="1.6" fill="#fff" opacity="0.37"/>
+<circle cx="350" cy="94" r="1.8" fill="#fff" opacity="0.94"/>
+<circle cx="132" cy="20" r="1.2" fill="#fff" opacity="0.38"/>
+<circle cx="324" cy="310" r="1.7" fill="#fff" opacity="0.72"/>
+<circle cx="391" cy="295" r="1.8" fill="#fff" opacity="0.86"/>
+<circle cx="53" cy="317" r="1.7" fill="#fff" opacity="0.82"/>
+<circle cx="293" cy="463" r="1.9" fill="#fff" opacity="0.40"/>
+<circle cx="306" cy="352" r="1.4" fill="#fff" opacity="0.43"/>
+<circle cx="141" cy="310" r="1.8" fill="#fff" opacity="0.50"/>
+<circle cx="381" cy="427" r="1.8" fill="#fff" opacity="0.85"/>
+<circle cx="364" cy="267" r="1.9" fill="#fff" opacity="0.60"/>
+<circle cx="375" cy="299" r="0.3" fill="#fff" opacity="0.58"/>
+<circle cx="182" cy="143" r="0.5" fill="#fff" opacity="0.73"/>
+<circle cx="258" cy="81" r="0.5" fill="#fff" opacity="0.65"/>
+<circle cx="346" cy="302" r="0.5" fill="#fff" opacity="0.44"/>
+<circle cx="323" cy="437" r="0.9" fill="#fff" opacity="0.95"/>
+<circle cx="3" cy="420" r="0.4" fill="#fff" opacity="0.64"/>
+<circle cx="92" cy="325" r="0.3" fill="#fff" opacity="0.99"/>
+<circle cx="248.0" cy="204.00000000000003" r="68.0" fill="#6d28d9" opacity=".9"/>
+<ellipse cx="248.0" cy="204.00000000000003" rx="120.0" ry="22.0" fill="none" stroke="#fff" stroke-width="3" opacity=".8" transform="rotate(-18 248.0 204.00000000000003)"/>
+<rect width="400" height="600" fill="url(#fade)"/>
+<rect x="10" y="10" width="380" height="580" fill="none" stroke="#f5b84a" stroke-width="1.5" opacity=".55"/>
+<text x="24" y="42" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="3" fill="#f5b84a">AURUMFLIX FILM</text>
+<text x="200" y="470" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#fff"><tspan x="200" dy="0">Orbit Seven</tspan></text>
+<text x="200" y="560" text-anchor="middle" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="14" letter-spacing="4" fill="#f5b84a">SCI-FI · 2026</text>
+</svg>
