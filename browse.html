@@ -1,0 +1,123 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse | AURUMFLIX</title>
+  <meta name="description" content="Search and filter the AURUMFLIX catalogue.">
+  <meta name="theme-color" content="#0b0b10">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="browse">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="assets/images/aurumflix-logo-dark-bg.svg" alt="AURUMFLIX home" width="160" height="40"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 align-items-lg-center"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link active" href="browse.html" aria-current="page">Browse</a></li><li class="nav-item"><a class="nav-link" href="mylist.html">My List <span class="badge-count" data-list-count hidden>0</span></a></li><li class="nav-item"><a class="nav-link" href="about.html">About &amp; Help</a></li></ul>
+        <form class="nav-search" action="browse.html" method="get" role="search">
+          <label class="visually-hidden" for="navSearch">Search titles</label>
+          <input id="navSearch" class="form-control form-control-sm" type="search" name="q" placeholder="Search titles…">
+          <button class="btn btn-sm btn-ghost" type="submit">Search</button>
+        </form>
+        <a class="btn btn-sm btn-aurum ms-lg-3 mt-2 mt-lg-0" href="signin.html">Sign In</a>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <h1>Browse the Catalogue</h1>
+      <p class="text-secondary mb-0">Films, series, documentaries and educational videos. Search, filter and build your list.</p>
+    </div>
+  </section>
+  <div class="container mt-4">
+    <form class="filters" role="search" aria-label="Search and filter titles" onsubmit="return false">
+      <div class="row g-3 align-items-end">
+        <div class="col-12 col-lg-4">
+          <label for="searchInput" class="form-label">Search by name or description</label>
+          <input id="searchInput" class="form-control" type="search" placeholder="e.g. radio, mountain, robot…" autocomplete="off">
+        </div>
+        <div class="col-6 col-lg-2">
+          <label for="genreFilter" class="form-label">Genre</label>
+          <select id="genreFilter" class="form-select"><option value="all">All genres</option></select>
+        </div>
+        <div class="col-6 col-lg-2">
+          <label for="typeFilter" class="form-label">Content type</label>
+          <select id="typeFilter" class="form-select"><option value="all">All types</option></select>
+        </div>
+        <div class="col-6 col-lg-2">
+          <label for="sortSelect" class="form-label">Sort by</label>
+          <select id="sortSelect" class="form-select">
+            <option value="default">Featured</option><option value="newest">Newest first</option><option value="az">A to Z</option>
+          </select>
+        </div>
+        <div class="col-6 col-lg-2 d-grid">
+          <button id="resetFilters" type="button" class="btn btn-ghost">Reset</button>
+        </div>
+      </div>
+    </form>
+    <div id="status" class="status-bar mb-2" aria-live="polite"></div>
+    <p id="resultCount" class="text-secondary" aria-live="polite"></p>
+    <div id="catalogueGrid" class="catalogue-grid"></div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12 col-md-5">
+        <img src="assets/images/aurumflix-logo-dark-bg.svg" alt="AURUMFLIX" width="160" height="40" class="mb-3">
+        <p>AURUMFLIX is a student project for BIWD1110/DIWD1110 Principles of Web Design at Limkokwing University of Creative Technology, Lesotho. It is a demonstration site: no real accounts, payments or streaming service.</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h2>Explore</h2>
+        <ul><li><a href="index.html">Home</a></li><li><a href="browse.html">Browse</a></li><li><a href="mylist.html">My List</a></li><li><a href="signin.html">Sign In</a></li><li><a href="about.html">About &amp; Help</a></li></ul>
+      </div>
+      <div class="col-6 col-md-4">
+        <h2>Attribution</h2>
+        <p class="mb-1">Poster and banner artwork: original SVG artwork created by the AURUMFLIX team.</p>
+        <p class="mb-0">Sample videos: <em>Big Buck Bunny</em>, <em>Sintel</em> and <em>Tears of Steel</em> © Blender Foundation (<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>). Bootstrap 5.3 (MIT licence).</p>
+      </div>
+    </div>
+    <p class="text-center mt-4 mb-0">© 2026 AURUMFLIX student project · Not a real streaming service</p>
+  </div>
+</footer>
+<div class="modal fade" id="detailsModal" tabindex="-1" aria-labelledby="detailsTitle" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header border-0 pb-0">
+        <h2 class="modal-title fs-3" id="detailsTitle">Title</h2>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close details"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-4">
+          <div class="col-12 col-md-4 col-lg-3"><img id="detailsPoster" class="img-fluid rounded" src="assets/posters/title-01.svg" alt="" width="400" height="600"></div>
+          <div class="col-12 col-md-8 col-lg-9">
+            <div class="meta-chips" id="detailsMeta"></div>
+            <p id="detailsSynopsis" class="lead fs-6"></p>
+            <div class="d-flex flex-wrap gap-2">
+              <button type="button" class="btn btn-aurum" data-action="play">▶ Watch Trailer</button>
+              <button type="button" class="btn btn-outline-light" id="modalListBtn" data-action="toggle-list" data-id="0" aria-pressed="false">+ My List</button>
+            </div>
+            <div class="player-wrap" id="playerWrap" hidden></div>
+            <p class="credit mt-3 mb-1" id="detailsCredit"></p>
+            <p class="credit" id="detailsLinks"></p>
+            <h3 class="related-title">More like this</h3>
+            <div class="related-row" id="relatedRow"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+<script src="js/titles-fallback.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
